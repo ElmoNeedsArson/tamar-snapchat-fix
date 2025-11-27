@@ -1,0 +1,16 @@
+{
+  "name": "tamar-snapchat-fix",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "unzipper": "^0.12.3"
+  }
+}
